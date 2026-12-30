@@ -1,0 +1,25 @@
+# Dependencies & builds
+node_modules/
+build/
+dist/
+.remotion/
+
+# Heavy media outputs & raw captures
+raw_clips/
+output/
+out/
+qc/
+voices/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+
+# Python & OS
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+Thumbs.db

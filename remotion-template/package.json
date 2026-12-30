@@ -1,0 +1,23 @@
+{
+  "name": "roblox-3d-series-remotion",
+  "version": "1.0.0",
+  "description": "Dual-Aspect (YouTube 16:9 + TikTok/Reels 9:16) Remotion Studio Template for Roblox 3D Animated Series",
+  "private": true,
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.547"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio --port 3030",
+    "typecheck": "tsc --noEmit",
+    "render:youtube": "remotion render YouTube16x9 ../output/Final_YouTube_16x9_FullHD.mp4 --codec=h264 --crf=14 --image-format=png --pixel-format=yuv420p --audio-codec=aac --audio-bitrate=320k --concurrency=2 --offthreadvideo-cache-size-in-bytes=536870912 --overwrite",
+    "render:tiktok": "remotion render TikTok9x16 ../output/Final_TikTok_9x16_FullHD.mp4 --codec=h264 --crf=14 --image-format=png --pixel-format=yuv420p --audio-codec=aac --audio-bitrate=320k --concurrency=2 --offthreadvideo-cache-size-in-bytes=536870912 --overwrite"
+  }
+}
